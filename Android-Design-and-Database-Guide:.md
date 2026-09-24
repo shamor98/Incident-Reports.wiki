@@ -36,3 +36,11 @@ Developers should test:
 -	Report deletes
 -	Retrieve the report
 -	Confirm that information remains correct
+
+Xia, V. (2017, April 7). A beginner’s guide—What is wireframe in software development? Medium. [Medium](https://medium.com/%40Vincentxia77/a-beginners-guide-what-is-wireframe-in-software-development-60a5ab02212b)
+
+Mbano, U. (2022, April 12). Android Room versus SQLite—Which is best? Medium.
+
+EWSolutions. (2026, June 15). Foundations of database operations. [https://www.ewsolutions.com/foundations-database-operations/](https://www.ewsolutions.com/foundations-database-operations/?utm_source=chatgpt.com)
+
+WeWeb. (n.d.). Understanding database structure. WeWeb Documentation. [https://docs.weweb.io/web-development-basics/understanding-database-structure.html](https://docs.weweb.io/web-development-basics/understanding-database-structure.html?utm_source=chatgpt.com)
